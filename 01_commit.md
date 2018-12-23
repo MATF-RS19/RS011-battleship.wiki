@@ -1,12 +1,12 @@
-Datum: 22.12.2018.
-### Urađeno:
-* određeno šta će sve projekat obuhvatati
-* napravljena tabla za svakog igraca
+Date: 22.12.2018.
+### Done:
+* analyzed what the project should include
+* implemented table for each player
 
-### Plan za dalji rad:
-* napraviti brodove
-* napraviti kako ce se brodovi postavljati na tablu
-* dodati client-socket mehanizam kako bi mogla da igraju dva igrača
-* dodati animaciju potapanja broda
+### To do:
+* implement ship class
+* implement function for placement of ships on table
+* implement two players with client-server model
+* add animation for sinking ships
 
 ![01_screenshot](https://github.com/MATF-RS19/RS011-battleship/blob/master/screenshots/01.png)
