@@ -9,6 +9,7 @@ Date: 27.12.2018
 * implement classes player and game
 * implement sinking of ships
 * implement moving ships on selected squares on board
+* client-server implementation 
 
 ![06_1](https://github.com/MATF-RS19/RS011-battleship/blob/master/screenshots/06_1.png)
 ![06_2](https://github.com/MATF-RS19/RS011-battleship/blob/master/screenshots/06_2.png)
