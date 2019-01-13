@@ -2,6 +2,7 @@
 * Implemented client-server communication
 * Changed scene design for GameServer dialog
 * Changed scene design of MainWindow
+* Added icons for both applications
 * Added comments
 
 ### To do:
